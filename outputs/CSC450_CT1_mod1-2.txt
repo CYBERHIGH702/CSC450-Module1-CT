@@ -1,0 +1,3 @@
+Please be sure to correct all syntax errors in this program
+I have corrected all errors for this program.
+ The total amount of money available is = 1000.50
