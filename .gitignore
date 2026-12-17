@@ -1,0 +1,13 @@
+# Eclipse CDT build folders
+Debug/
+Release/
+build/
+
+# Compiled output
+*.exe
+*.o
+*.obj
+
+# Eclipse workspace metadata
+.metadata/
+.settings/
